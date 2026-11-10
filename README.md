@@ -7,7 +7,7 @@
 </div>
 
 <div align="center">
-
+<a href="https://portfolio-youseffahim.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Website-10B981?style=for-the-badge&logo=globe&logoColor=F8FAFC&labelColor=0B1120" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/yousef-fahem/"><img src="https://img.shields.io/badge/LINKEDIN-yousef--fahem-3B82F6?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=0B1120" alt="LinkedIn: yousef-fahem" /></a>
 <a href="mailto:yousef.fahem11@gmail.com"><img src="https://img.shields.io/badge/EMAIL-yousef.fahem11@gmail.com-06B6D4?style=for-the-badge&logo=gmail&logoColor=F8FAFC&labelColor=0B1120" alt="Email: yousef.fahem11@gmail.com" /></a>
 <a href="https://github.com/youseffahem"><img src="https://img.shields.io/badge/GITHUB-youseffahem-8B5CF6?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B1120" alt="GitHub: youseffahem" /></a>
@@ -353,7 +353,8 @@
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/section-connect.svg" /><img src="./assets/section-connect.svg" width="100%" alt="Section: Connect. Links, education and certificates." /></picture>
 
 <div align="center">
-
+<a href="https://portfolio-youseffahim.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Website-10B981?style=for-the-badge&logo=globe&logoColor=F8FAFC&labelColor=0B1120" alt="Portfolio" /></a>
+  
 <a href="https://www.linkedin.com/in/yousef-fahem/"><img src="https://img.shields.io/badge/LINKEDIN-3B82F6?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=0B1120" alt="LinkedIn" /></a>
 <a href="mailto:yousef.fahem11@gmail.com"><img src="https://img.shields.io/badge/EMAIL-06B6D4?style=for-the-badge&logo=gmail&logoColor=F8FAFC&labelColor=0B1120" alt="Email" /></a>
 <a href="https://github.com/youseffahem"><img src="https://img.shields.io/badge/GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B1120" alt="GitHub" /></a>
@@ -384,6 +385,10 @@
 
 <tr>
 <td>Ray Group</td><td>Full-Stack Development with Python</td><td>2026</td>
+</tr>
+
+<tr>
+<td>IBM | Coursera</td><td>Computer Vision and Image Processing &mdash; <a href="https://www.coursera.org/account/accomplishments/verify/6BTESGX3E39M">certificate</a</td><td>Nov 2026</td>
 </tr>
 
 </table>
