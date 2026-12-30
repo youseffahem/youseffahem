@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1122" height="183" viewBox="0 0 1122 183" role="img">
+<title>B.Sc. Computer Science — Modern Academy, Maadi</title>
+<defs>
+<radialGradient id="glow"><stop stop-color="#fff5cf"/><stop offset=".14" stop-color="#ffad47"/><stop offset=".45" stop-color="#ff580d" stop-opacity=".56"/><stop offset="1" stop-color="#ff4700" stop-opacity="0"/></radialGradient>
+<linearGradient id="laser"><stop stop-color="#ff5000" stop-opacity="0"/><stop offset=".27" stop-color="#ff5e12"/><stop offset=".5" stop-color="#ffe5b0"/><stop offset=".73" stop-color="#ff6818"/><stop offset="1" stop-color="#ff6818" stop-opacity="0"/></linearGradient>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-weight:500}
+.bold{font-weight:700;letter-spacing:-.045em}
+.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:.02em}
+</style>
+</defs>
+<rect width="100%" height="100%" fill="#090c10"/>
+<path d="M40 2H1082" stroke="#87898e" stroke-width="1.4" fill="none" /><text x="40" y="42" font-size="22" fill="#ff621e" class="mono" >08 /</text><g style=""><text x="115" y="42" font-size="22" fill="#faf7f1" class="mono" letter-spacing="2">EDUCATION &amp; TRAINING</text></g><path d="M40 62H1082" stroke="#87898e" stroke-width="1.4" fill="none" /><g transform="translate(0 78) scale(1)"><path d="M66 52.5V105" stroke="#ff621e" stroke-width="3" fill="none" /><circle cx="66" cy="52.5" r="9" fill="#ff621e" /><circle cx="66" cy="52.5" r="4" fill="#faf7f1" /><g style=""><g transform="translate(349 52.5) scale(1)"><path d="M-32 20L0 -20L32 20M-14 20L2 0L17 20" stroke="#faf7f1" stroke-width="6" fill="none" /></g><text x="111" y="61.5" font-size="25" fill="#faf7f1" class="mono" >2023 – 2027</text><path d="M286 24V81" stroke="#767777" stroke-width="1.6" fill="none" /><text x="413" y="45" font-size="36" fill="#faf7f1" class="bold" >B.Sc. Computer Science</text><text x="413" y="80" font-size="25" fill="#cdcac7" class="mono" textLength="329.7" lengthAdjust="spacingAndGlyphs">Modern Academy, Maadi</text></g><path d="M93 104H1082" stroke="#565a61" stroke-width="1.4" fill="none" /></g>
+</svg>

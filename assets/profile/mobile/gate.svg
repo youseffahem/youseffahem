@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="142" viewBox="0 0 680 142" role="img">
+<title>IT-GATE — AI and Machine Learning</title>
+<defs>
+<radialGradient id="glow"><stop stop-color="#fff5cf"/><stop offset=".14" stop-color="#ffad47"/><stop offset=".45" stop-color="#ff580d" stop-opacity=".56"/><stop offset="1" stop-color="#ff4700" stop-opacity="0"/></radialGradient>
+<linearGradient id="laser"><stop stop-color="#ff5000" stop-opacity="0"/><stop offset=".27" stop-color="#ff5e12"/><stop offset=".5" stop-color="#ffe5b0"/><stop offset=".73" stop-color="#ff6818"/><stop offset="1" stop-color="#ff6818" stop-opacity="0"/></linearGradient>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-weight:500}
+.bold{font-weight:700;letter-spacing:-.045em}
+.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:.02em}
+@keyframes point{0%,50%,80%,100%{transform:translate(0,0)}59%{transform:translate(-3px,3px)}66%{transform:translate(5px,-5px);stroke:#ff9749}}
+@keyframes active{0%,19%,100%{opacity:0}5%,13%{opacity:1}}
+@keyframes route{0%,13%{opacity:.85}25%,100%{opacity:0}}
+@keyframes eject{0%{opacity:1;stroke-dashoffset:33}14%,100%{opacity:0;stroke-dashoffset:-100}}
+@keyframes flow{to{stroke-dashoffset:-100}}
+@keyframes pulse{0%,100%{opacity:.2}45%{opacity:1}}
+@keyframes enter{from{opacity:.56;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.moving{display:inline}
+.enter{animation:enter .65s ease-out both}
+@keyframes visit{0%,8%{opacity:1;transform:scale(1.1)}17%,92%{opacity:0;transform:scale(.75)}100%{opacity:1;transform:scale(1.1)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</defs>
+<rect width="100%" height="100%" fill="#090c10"/>
+<g transform="translate(0 0) scale(1)"><path d="M32 0V142" stroke="#ff621e" stroke-width="3" fill="none" /><circle cx="32" cy="71" r="9" fill="#ff621e" /><circle cx="32" cy="71" r="4" fill="#faf7f1" /><!--motion--><g class="moving" display="none"><g transform="translate(32 71) scale(1)"><g style="animation:visit 7.2s -4.8s infinite"><circle cx="0" cy="0" r="27" fill="url(#glow)" /><circle cx="0" cy="0" r="15" fill="none" stroke="#ff621e" stroke-width="2"/></g></g></g><!--end-motion--><g style="animation:enter .78s cubic-bezier(.19,.86,.3,1) 0.13s both"><g transform="translate(90 33) scale(0.64)"><text x="0" y="12" font-size="36" fill="#faf7f1" class="bold" text-anchor="middle" font-style="italic">ITG</text></g><text x="141" y="41" font-size="23" fill="#faf7f1" class="mono" >2025</text><text x="69" y="81" font-size="32" fill="#faf7f1" class="bold" >IT-GATE</text><text x="69" y="119" font-size="24" fill="#cdcac7" class="mono" textLength="345" lengthAdjust="spacingAndGlyphs">AI and Machine Learning</text></g><path d="M59 141H640" stroke="#565a61" stroke-width="1.4" fill="none" /></g>
+</svg>

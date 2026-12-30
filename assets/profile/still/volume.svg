@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1122" height="169" viewBox="0 0 1122 169" role="img">
+<title>Hand Gesture Volume Control</title>
+<defs>
+<radialGradient id="glow"><stop stop-color="#fff5cf"/><stop offset=".14" stop-color="#ffad47"/><stop offset=".45" stop-color="#ff580d" stop-opacity=".56"/><stop offset="1" stop-color="#ff4700" stop-opacity="0"/></radialGradient>
+<linearGradient id="laser"><stop stop-color="#ff5000" stop-opacity="0"/><stop offset=".27" stop-color="#ff5e12"/><stop offset=".5" stop-color="#ffe5b0"/><stop offset=".73" stop-color="#ff6818"/><stop offset="1" stop-color="#ff6818" stop-opacity="0"/></linearGradient>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-weight:500}
+.bold{font-weight:700;letter-spacing:-.045em}
+.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:.02em}
+</style>
+</defs>
+<rect width="100%" height="100%" fill="#090c10"/>
+<path d="M40 2H1082" stroke="#87898e" stroke-width="1.4" fill="none" /><text x="40" y="42" font-size="22" fill="#ff621e" class="mono" >03 /</text><g style=""><text x="115" y="42" font-size="22" fill="#faf7f1" class="mono" letter-spacing="2">MORE EXPERIMENTS</text></g><path d="M40 62H1082" stroke="#87898e" stroke-width="1.4" fill="none" /><g transform="translate(0 81) scale(1)"><g transform="translate(46 22) scale(1)"><path d="M9 39L1 26Q0 20 6 23L12 29V9Q15 5 18 9V21V3Q21 -1 24 3V21V5Q27 1 30 5V22V11Q33 7 36 11V32Q30 46 16 45Z" stroke="#ff621e" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 39L1 26Q0 20 6 23L12 29V9Q15 5 18 9V21V3Q21 -1 24 3V21V5Q27 1 30 5V22V11Q33 7 36 11V32Q30 46 16 45Z" stroke="#ffc285" stroke-width="2.6" fill="none" pathLength="100" stroke-dasharray="14 86" stroke-linecap="round" style=""/></g><g style=""><text x="118" y="55" font-size="31" fill="#faf7f1" class="bold" >Hand Gesture Volume Control</text></g><text x="995" y="53" font-size="23" fill="#cdcac7" class="mono" text-anchor="end">MediaPipe</text><g transform="translate(1052 32) scale(0.9166666666666666)"><path d="M0 24L24 0M3 0H24V21" stroke="#faf7f1" stroke-width="3.4" fill="none" style=""/></g><path d="M40 86H1082" stroke="#87898e" stroke-width="1.4" fill="none" /></g>
+</svg>

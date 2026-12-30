@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="106" viewBox="0 0 680 106" role="img">
+<title>Hospital Management System</title>
+<defs>
+<radialGradient id="glow"><stop stop-color="#fff5cf"/><stop offset=".14" stop-color="#ffad47"/><stop offset=".45" stop-color="#ff580d" stop-opacity=".56"/><stop offset="1" stop-color="#ff4700" stop-opacity="0"/></radialGradient>
+<linearGradient id="laser"><stop stop-color="#ff5000" stop-opacity="0"/><stop offset=".27" stop-color="#ff5e12"/><stop offset=".5" stop-color="#ffe5b0"/><stop offset=".73" stop-color="#ff6818"/><stop offset="1" stop-color="#ff6818" stop-opacity="0"/></linearGradient>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-weight:500}
+.bold{font-weight:700;letter-spacing:-.045em}
+.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:.02em}
+@keyframes point{0%,50%,80%,100%{transform:translate(0,0)}59%{transform:translate(-3px,3px)}66%{transform:translate(5px,-5px);stroke:#ff9749}}
+@keyframes active{0%,19%,100%{opacity:0}5%,13%{opacity:1}}
+@keyframes route{0%,13%{opacity:.85}25%,100%{opacity:0}}
+@keyframes eject{0%{opacity:1;stroke-dashoffset:33}14%,100%{opacity:0;stroke-dashoffset:-100}}
+@keyframes flow{to{stroke-dashoffset:-100}}
+@keyframes pulse{0%,100%{opacity:.2}45%{opacity:1}}
+@keyframes enter{from{opacity:.56;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.moving{display:inline}
+.enter{animation:enter .65s ease-out both}
+
+@keyframes panel{0%,41%,88%,100%{transform:translateX(0)}50%,78%{transform:translateX(618px)}}
+@keyframes hatch{0%,41%,51%,77%,88%,100%{opacity:0}43%,48%,80%,86%{opacity:1}}
+@keyframes throb{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes rows{0%,100%{transform:scaleX(.23)}65%{transform:scaleX(1)}}
+@keyframes weight{0%,8%,100%{transform:translateY(33px)}42%,58%{transform:translateY(-30px)}}
+@keyframes gauge{0%,100%{stroke-dashoffset:84}48%,58%{stroke-dashoffset:12}}
+@keyframes buildLine{0%,100%{stroke-dashoffset:95}32%,79%{stroke-dashoffset:0}}
+@keyframes bulb{0%,100%{opacity:.15}40%,60%{opacity:.95}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-216px)}}
+@keyframes packet{0%{transform:translateX(0);opacity:0}18%,80%{opacity:1}100%{transform:translateX(120px);opacity:0}}
+@keyframes sparkle{to{stroke-dashoffset:-32}}
+@keyframes snap{0%,63%,100%{transform:scale(1)}73%{transform:scale(.87)}81%{transform:scale(1.07)}}
+@keyframes node{0%,100%{fill:#34363c}30%,50%{fill:#ff742a}}
+
+@keyframes reveal{from{opacity:.08;transform:translateX(36px)}to{opacity:1;transform:translateX(0)}}
+@keyframes glint{0%{transform:translateX(-160px)}36%,100%{transform:translateX(810px)}}
+@keyframes heart{0%,20%,42%,100%{opacity:.12}11%,32%{opacity:1}}
+@keyframes level{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@keyframes led{0%,54%,95%,100%{opacity:.04}68%,80%{opacity:.9}}
+@keyframes build{0%{transform:translateY(34px);opacity:0}38%{opacity:1}100%{transform:translateY(-103px);opacity:0}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</defs>
+<rect width="100%" height="100%" fill="#090c10"/>
+<g transform="translate(0 0) scale(1)"><g transform="translate(46 26) scale(1)"><path d="M9 41V3H34V41M1 41V17H9M34 17H42V41ZM14 14H29M21 7V21M17 41V29H26V41" stroke="#ff621e" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 41V3H34V41M1 41V17H9M34 17H42V41ZM14 14H29M21 7V21M17 41V29H26V41" stroke="#ffc285" stroke-width="2.6" fill="none" pathLength="100" stroke-dasharray="14 86" stroke-linecap="round" style="animation:flow 3s linear 0s infinite"/></g><g style="animation:enter .78s cubic-bezier(.19,.86,.3,1) 0.3s both"><text x="118" y="45" font-size="31" fill="#faf7f1" class="bold" >Hospital Management System</text></g><!--motion--><g class="moving" display="none"><g transform="translate(425 76) scale(0.85)"><path d="M0 0H22L30 -7L39 10L50 -20L59 17L67 -5L78 0H110" stroke="#b94d23" stroke-width="2.5" fill="none" /><path d="M0 0H22L30 -7L39 10L50 -20L59 17L67 -5L78 0H110" stroke="#faf7f1" stroke-width="3.5" fill="none" pathLength="100" stroke-dasharray="28 72" stroke-linecap="round" style="animation:flow 1.4s linear 0s infinite"/></g></g><!--end-motion--><text x="118" y="80" font-size="23" fill="#cdcac7" class="mono" >C++</text><g transform="translate(610 41) scale(0.9166666666666666)"><path d="M0 24L24 0M3 0H24V21" stroke="#faf7f1" stroke-width="3.4" fill="none" style="animation:point 4.8s ease-in-out -3.6s infinite"/></g></g>
+</svg>

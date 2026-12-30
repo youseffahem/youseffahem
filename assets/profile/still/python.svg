@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1122" height="105" viewBox="0 0 1122 105" role="img">
+<title>Ex-Fresher — Python Programming</title>
+<defs>
+<radialGradient id="glow"><stop stop-color="#fff5cf"/><stop offset=".14" stop-color="#ffad47"/><stop offset=".45" stop-color="#ff580d" stop-opacity=".56"/><stop offset="1" stop-color="#ff4700" stop-opacity="0"/></radialGradient>
+<linearGradient id="laser"><stop stop-color="#ff5000" stop-opacity="0"/><stop offset=".27" stop-color="#ff5e12"/><stop offset=".5" stop-color="#ffe5b0"/><stop offset=".73" stop-color="#ff6818"/><stop offset="1" stop-color="#ff6818" stop-opacity="0"/></linearGradient>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-weight:500}
+.bold{font-weight:700;letter-spacing:-.045em}
+.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:.02em}
+</style>
+</defs>
+<rect width="100%" height="100%" fill="#090c10"/>
+<g transform="translate(0 0) scale(1)"><path d="M66 0V52.5" stroke="#ff621e" stroke-width="3" fill="none" /><circle cx="66" cy="52.5" r="9" fill="#ff621e" /><circle cx="66" cy="52.5" r="4" fill="#faf7f1" /><g style=""><g transform="translate(349 52.5) scale(1)"><path d="M-12 -15L-30 0L-12 15M12 -15L30 0L12 15M5 -22L-5 22" stroke="#faf7f1" stroke-width="3.4" fill="none" /></g><text x="111" y="61.5" font-size="25" fill="#faf7f1" class="mono" >6 months</text><path d="M286 24V81" stroke="#767777" stroke-width="1.6" fill="none" /><text x="413" y="45" font-size="36" fill="#faf7f1" class="bold" >Ex-Fresher</text><text x="413" y="80" font-size="25" fill="#cdcac7" class="mono" textLength="282.59999999999997" lengthAdjust="spacingAndGlyphs">Python Programming</text><g transform="translate(709.5999999999999 61) scale(0.75)"><path d="M0 24L24 0M3 0H24V21" stroke="#ff621e" stroke-width="3.4" fill="none" style=""/></g></g></g>
+</svg>

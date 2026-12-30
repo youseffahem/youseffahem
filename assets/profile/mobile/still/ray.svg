@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="142" viewBox="0 0 680 142" role="img">
+<title>Ray Group — Full-Stack Development with Python</title>
+<defs>
+<radialGradient id="glow"><stop stop-color="#fff5cf"/><stop offset=".14" stop-color="#ffad47"/><stop offset=".45" stop-color="#ff580d" stop-opacity=".56"/><stop offset="1" stop-color="#ff4700" stop-opacity="0"/></radialGradient>
+<linearGradient id="laser"><stop stop-color="#ff5000" stop-opacity="0"/><stop offset=".27" stop-color="#ff5e12"/><stop offset=".5" stop-color="#ffe5b0"/><stop offset=".73" stop-color="#ff6818"/><stop offset="1" stop-color="#ff6818" stop-opacity="0"/></linearGradient>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-weight:500}
+.bold{font-weight:700;letter-spacing:-.045em}
+.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:.02em}
+</style>
+</defs>
+<rect width="100%" height="100%" fill="#090c10"/>
+<g transform="translate(0 0) scale(1)"><path d="M32 0V142" stroke="#ff621e" stroke-width="3" fill="none" /><circle cx="32" cy="71" r="9" fill="#ff621e" /><circle cx="32" cy="71" r="4" fill="#faf7f1" /><g style=""><g transform="translate(90 33) scale(0.64)"><path d="M-27 -11L0 -25L27 -11L0 3ZM-27 0L0 14L27 0M-27 11L0 25L27 11" stroke="#faf7f1" stroke-width="3.4" fill="none" /></g><text x="141" y="41" font-size="23" fill="#faf7f1" class="mono" >2026</text><text x="69" y="81" font-size="32" fill="#faf7f1" class="bold" >Ray Group</text><text x="69" y="119" font-size="24" fill="#cdcac7" class="mono" textLength="510" lengthAdjust="spacingAndGlyphs">Full-Stack Development with Python</text></g><path d="M59 141H640" stroke="#565a61" stroke-width="1.4" fill="none" /></g>
+</svg>

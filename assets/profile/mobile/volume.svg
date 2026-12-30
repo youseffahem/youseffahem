@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="187" viewBox="0 0 680 187" role="img">
+<title>Hand Gesture Volume Control</title>
+<defs>
+<radialGradient id="glow"><stop stop-color="#fff5cf"/><stop offset=".14" stop-color="#ffad47"/><stop offset=".45" stop-color="#ff580d" stop-opacity=".56"/><stop offset="1" stop-color="#ff4700" stop-opacity="0"/></radialGradient>
+<linearGradient id="laser"><stop stop-color="#ff5000" stop-opacity="0"/><stop offset=".27" stop-color="#ff5e12"/><stop offset=".5" stop-color="#ffe5b0"/><stop offset=".73" stop-color="#ff6818"/><stop offset="1" stop-color="#ff6818" stop-opacity="0"/></linearGradient>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-weight:500}
+.bold{font-weight:700;letter-spacing:-.045em}
+.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:.02em}
+@keyframes point{0%,50%,80%,100%{transform:translate(0,0)}59%{transform:translate(-3px,3px)}66%{transform:translate(5px,-5px);stroke:#ff9749}}
+@keyframes active{0%,19%,100%{opacity:0}5%,13%{opacity:1}}
+@keyframes route{0%,13%{opacity:.85}25%,100%{opacity:0}}
+@keyframes eject{0%{opacity:1;stroke-dashoffset:33}14%,100%{opacity:0;stroke-dashoffset:-100}}
+@keyframes flow{to{stroke-dashoffset:-100}}
+@keyframes pulse{0%,100%{opacity:.2}45%{opacity:1}}
+@keyframes enter{from{opacity:.56;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.moving{display:inline}
+.enter{animation:enter .65s ease-out both}
+
+@keyframes panel{0%,41%,88%,100%{transform:translateX(0)}50%,78%{transform:translateX(618px)}}
+@keyframes hatch{0%,41%,51%,77%,88%,100%{opacity:0}43%,48%,80%,86%{opacity:1}}
+@keyframes throb{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes rows{0%,100%{transform:scaleX(.23)}65%{transform:scaleX(1)}}
+@keyframes weight{0%,8%,100%{transform:translateY(33px)}42%,58%{transform:translateY(-30px)}}
+@keyframes gauge{0%,100%{stroke-dashoffset:84}48%,58%{stroke-dashoffset:12}}
+@keyframes buildLine{0%,100%{stroke-dashoffset:95}32%,79%{stroke-dashoffset:0}}
+@keyframes bulb{0%,100%{opacity:.15}40%,60%{opacity:.95}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-216px)}}
+@keyframes packet{0%{transform:translateX(0);opacity:0}18%,80%{opacity:1}100%{transform:translateX(120px);opacity:0}}
+@keyframes sparkle{to{stroke-dashoffset:-32}}
+@keyframes snap{0%,63%,100%{transform:scale(1)}73%{transform:scale(.87)}81%{transform:scale(1.07)}}
+@keyframes node{0%,100%{fill:#34363c}30%,50%{fill:#ff742a}}
+
+@keyframes reveal{from{opacity:.08;transform:translateX(36px)}to{opacity:1;transform:translateX(0)}}
+@keyframes glint{0%{transform:translateX(-160px)}36%,100%{transform:translateX(810px)}}
+@keyframes heart{0%,20%,42%,100%{opacity:.12}11%,32%{opacity:1}}
+@keyframes level{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@keyframes led{0%,54%,95%,100%{opacity:.04}68%,80%{opacity:.9}}
+@keyframes build{0%{transform:translateY(34px);opacity:0}38%{opacity:1}100%{transform:translateY(-103px);opacity:0}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</defs>
+<rect width="100%" height="100%" fill="#090c10"/>
+<path d="M40 2H640" stroke="#87898e" stroke-width="1.4" fill="none" /><!--motion--><g class="moving" display="none"><path d="M40 2H640" stroke="#ff621e" stroke-width="3" fill="none" pathLength="100" stroke-dasharray="14 86" style="animation:flow 5.6s linear -0.03s infinite"/></g><!--end-motion--><text x="40" y="42" font-size="22" fill="#ff621e" class="mono" >03 /</text><g style="animation:enter .78s cubic-bezier(.19,.86,.3,1) 0.14s both"><text x="115" y="42" font-size="22" fill="#faf7f1" class="mono" letter-spacing="2">MORE EXPERIMENTS</text></g><path d="M40 62H640" stroke="#87898e" stroke-width="1.4" fill="none" /><!--motion--><g class="moving" display="none"><path d="M40 62H640" stroke="#ff621e" stroke-width="3" fill="none" pathLength="100" stroke-dasharray="14 86" style="animation:flow 5.6s linear -0.81s infinite"/></g><!--end-motion--><g transform="translate(0 81) scale(1)"><g transform="translate(46 26) scale(1)"><path d="M9 39L1 26Q0 20 6 23L12 29V9Q15 5 18 9V21V3Q21 -1 24 3V21V5Q27 1 30 5V22V11Q33 7 36 11V32Q30 46 16 45Z" stroke="#ff621e" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 39L1 26Q0 20 6 23L12 29V9Q15 5 18 9V21V3Q21 -1 24 3V21V5Q27 1 30 5V22V11Q33 7 36 11V32Q30 46 16 45Z" stroke="#ffc285" stroke-width="2.6" fill="none" pathLength="100" stroke-dasharray="14 86" stroke-linecap="round" style="animation:flow 3s linear 0s infinite"/></g><g style="animation:enter .78s cubic-bezier(.19,.86,.3,1) 0s both"><text x="118" y="45" font-size="31" fill="#faf7f1" class="bold" >Hand Gesture Volume Control</text></g><!--motion--><g class="moving" display="none"><g transform="translate(425 76) scale(0.85)"><g transform="translate(0 0) scale(1)"><rect x="-3" y="-8" width="6" height="16" rx="3" fill="#faf7f1" style="animation:level 1.25s -0s ease-in-out infinite"/></g><g transform="translate(11 0) scale(1)"><rect x="-3" y="-9" width="6" height="18" rx="3" fill="#faf7f1" style="animation:level 1.25s -0.14s ease-in-out infinite"/></g><g transform="translate(22 0) scale(1)"><rect x="-3" y="-10" width="6" height="20" rx="3" fill="#faf7f1" style="animation:level 1.25s -0.28s ease-in-out infinite"/></g><g transform="translate(33 0) scale(1)"><rect x="-3" y="-11" width="6" height="22" rx="3" fill="#faf7f1" style="animation:level 1.25s -0.42s ease-in-out infinite"/></g><g transform="translate(44 0) scale(1)"><rect x="-3" y="-12" width="6" height="24" rx="3" fill="#faf7f1" style="animation:level 1.25s -0.56s ease-in-out infinite"/></g><g transform="translate(55 0) scale(1)"><rect x="-3" y="-13" width="6" height="26" rx="3" fill="#faf7f1" style="animation:level 1.25s -0.7s ease-in-out infinite"/></g><g transform="translate(66 0) scale(1)"><rect x="-3" y="-14" width="6" height="28" rx="3" fill="#faf7f1" style="animation:level 1.25s -0.84s ease-in-out infinite"/></g><g transform="translate(77 0) scale(1)"><rect x="-3" y="-15" width="6" height="30" rx="3" fill="#ff621e" style="animation:level 1.25s -0.98s ease-in-out infinite"/></g><g transform="translate(88 0) scale(1)"><rect x="-3" y="-16" width="6" height="32" rx="3" fill="#ff621e" style="animation:level 1.25s -1.12s ease-in-out infinite"/></g><g transform="translate(99 0) scale(1)"><rect x="-3" y="-17" width="6" height="34" rx="3" fill="#ff621e" style="animation:level 1.25s -1.26s ease-in-out infinite"/></g><g transform="translate(110 0) scale(1)"><rect x="-3" y="-18" width="6" height="36" rx="3" fill="#ff621e" style="animation:level 1.25s -1.4s ease-in-out infinite"/></g></g></g><!--end-motion--><text x="118" y="80" font-size="23" fill="#cdcac7" class="mono" >MediaPipe</text><g transform="translate(610 41) scale(0.9166666666666666)"><path d="M0 24L24 0M3 0H24V21" stroke="#faf7f1" stroke-width="3.4" fill="none" style="animation:point 4.8s ease-in-out -3.6s infinite"/></g><path d="M40 104H640" stroke="#87898e" stroke-width="1.4" fill="none" /><!--motion--><g class="moving" display="none"><path d="M40 104H640" stroke="#ff621e" stroke-width="3" fill="none" pathLength="100" stroke-dasharray="14 86" style="animation:flow 5.6s linear -1.35s infinite"/></g><!--end-motion--></g>
+</svg>
