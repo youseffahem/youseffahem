@@ -388,7 +388,7 @@
 </tr>
 
 <tr>
-<td>IBM | Coursera</td><td>Computer Vision and Image Processing &mdash; <a href="https://www.coursera.org/account/accomplishments/verify/6BTESGX3E39M">certificate</a</td><td>Nov 2026</td>
+<td>IBM | Coursera</td><td>Computer Vision and Image Processing &mdash; <a href="https://www.coursera.org/account/accomplishments/verify/6BTESGX3E39M">certificate</a></td><td>Nov 2026</td>
 </tr>
 
 </table>
